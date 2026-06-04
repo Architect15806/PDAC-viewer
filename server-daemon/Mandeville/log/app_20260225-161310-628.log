@@ -1,0 +1,55 @@
+2026-02-25 16:13:10 | INFO     | task_daemon.py:23 | daemon: >>>=== 进程守护者 Daemon 启动成功 ===<<<
+2026-02-25 16:14:41 | INFO     | task_daemon.py:28 | daemon: 进程守护者 Daemon 收到: {"time_stamp": "20260225-161441-659", "art_name": "PDAC-20260225-161421-663-art.nii.gz", "ven_name": "PDAC-20260225-161421-663-ven.nii.gz", "seg_name": "PDAC-20260225-161421-663.nii.gz"}
+2026-02-25 16:17:24 | INFO     | task_daemon.py:129 | daemon: ------ 进程守护者 Daemon 推理成功 ------
+2026-02-25 16:17:24 | INFO     | task_daemon.py:130 | 
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 1 cases in the source folder
+I am processing 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 1 cases that I would like to predict
+
+Predicting PDAC_00:
+perform_everything_on_device: True
+sending off prediction to background worker for resampling and export
+done with PDAC_00
+
+2026-02-25 16:17:24 | INFO     | task_daemon.py:50 | daemon: 推理结果重命名成功：PDAC-20260225-161421-663.nii.gz
+2026-02-25 16:22:38 | INFO     | task_daemon.py:28 | daemon: 进程守护者 Daemon 收到: {"time_stamp": "20260225-162238-207", "art_name": "PDAC-20260225-162217-403-art.nii.gz", "ven_name": "PDAC-20260225-162217-403-ven.nii.gz", "seg_name": "PDAC-20260225-162217-403.nii.gz"}
+2026-02-25 16:23:26 | INFO     | task_daemon.py:129 | daemon: ------ 进程守护者 Daemon 推理成功 ------
+2026-02-25 16:23:26 | INFO     | task_daemon.py:130 | 
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 1 cases in the source folder
+I am processing 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 1 cases that I would like to predict
+
+Predicting PDAC_00:
+perform_everything_on_device: True
+sending off prediction to background worker for resampling and export
+done with PDAC_00
+
+2026-02-25 16:23:26 | INFO     | task_daemon.py:50 | daemon: 推理结果重命名成功：PDAC-20260225-162217-403.nii.gz
+2026-02-25 16:29:25 | INFO     | task_daemon.py:28 | daemon: 进程守护者 Daemon 收到: {"time_stamp": "20260225-162925-371", "art_name": "PDAC-20260225-162905-325-art.nii.gz", "ven_name": "PDAC-20260225-162905-325-ven.nii.gz", "seg_name": "PDAC-20260225-162905-325.nii.gz"}
+2026-02-25 16:31:29 | INFO     | task_daemon.py:129 | daemon: ------ 进程守护者 Daemon 推理成功 ------
+2026-02-25 16:31:29 | INFO     | task_daemon.py:130 | 
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 1 cases in the source folder
+I am processing 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 1 cases that I would like to predict
+
+Predicting PDAC_00:
+perform_everything_on_device: True
+sending off prediction to background worker for resampling and export
+done with PDAC_00
+
+2026-02-25 16:31:29 | INFO     | task_daemon.py:50 | daemon: 推理结果重命名成功：PDAC-20260225-162905-325.nii.gz

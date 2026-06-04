@@ -1,0 +1,131 @@
+root - INFO - 正在读取图像文件: D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0000.nii.gz
+root - INFO - 图像文件读取成功
+root - INFO - 画布已更新
+root - INFO - 正在读取图像文件: D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0001.nii.gz
+root - INFO - 图像文件读取成功
+root - INFO - 画布已更新
+root - INFO - 正在等待远程服务器响应...
+root - INFO - 正在初始化 SSH 连接...
+utils.networks.connector - INFO - 正在连接服务器 ({self.host}:{self.port})...
+paramiko.transport - DEBUG - starting thread (client mode): 0xfbc53a60
+paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_4.0.0
+paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-ParaCloud
+paramiko.transport - INFO - Connected (version 2.0, client ParaCloud)
+paramiko.transport - DEBUG - === Key exchange possibilities ===
+paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group14-sha256, diffie-hellman-group14-sha1, diffie-hellman-group1-sha1
+paramiko.transport - DEBUG - server key: rsa-sha2-256, rsa-sha2-512, ssh-rsa
+paramiko.transport - DEBUG - client encrypt: aes128-gcm@openssh.com, chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, arcfour256, arcfour128, arcfour
+paramiko.transport - DEBUG - server encrypt: aes128-gcm@openssh.com, chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, arcfour256, arcfour128, arcfour
+paramiko.transport - DEBUG - client mac: hmac-sha2-256-etm@openssh.com, hmac-sha2-256, hmac-sha1, hmac-sha1-96
+paramiko.transport - DEBUG - server mac: hmac-sha2-256-etm@openssh.com, hmac-sha2-256, hmac-sha1, hmac-sha1-96
+paramiko.transport - DEBUG - client compress: none
+paramiko.transport - DEBUG - server compress: none
+paramiko.transport - DEBUG - client lang: <none>
+paramiko.transport - DEBUG - server lang: <none>
+paramiko.transport - DEBUG - kex follows: False
+paramiko.transport - DEBUG - === Key exchange agreements ===
+paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+paramiko.transport - DEBUG - HostKey: rsa-sha2-512
+paramiko.transport - DEBUG - Cipher: aes128-ctr
+paramiko.transport - DEBUG - MAC: hmac-sha2-256
+paramiko.transport - DEBUG - Compression: none
+paramiko.transport - DEBUG - === End of kex handshake ===
+paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+paramiko.transport - DEBUG - Switch to new keys ...
+paramiko.transport - DEBUG - Adding ssh-rsa host key for ssh.cn-zhongwei-1.paracloud.com: b'587a5ea5d2f978070da933eb1bf3b43a'
+paramiko.transport - DEBUG - userauth is OK
+paramiko.transport - INFO - Authentication (password) successful!
+utils.networks.connector - INFO - 服务器连接成功！
+root - INFO - 正在将文件 D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0000.nii.gz 上传为  PDAC-20260117-180520-336-art.nii.gz ...
+utils.networks.connector - INFO - 上传文件到服务器: D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0000.nii.gz -> /root/autodl-tmp/Mandeville/undone/PDAC-20260117-180520-336-art.nii.gz
+paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 0 opened.
+paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+utils.networks.connector - ERROR - 文件上传失败: scp: /root/autodl-tmp/Mandeville/undone/PDAC-20260117-180520-336-art.nii.gz: Permission denied
+
+root - INFO - 正在将文件 D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0001.nii.gz 上传为  PDAC-20260117-180520-336-ven.nii.gz ...
+utils.networks.connector - INFO - 上传文件到服务器: D:/Warkspaces/Datasets/nnUNet_raw/Dataset078_PDAC/imagesTr/PDAC_00_0001.nii.gz -> /root/autodl-tmp/Mandeville/undone/PDAC-20260117-180520-336-ven.nii.gz
+paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+utils.networks.connector - ERROR - 文件上传失败: Channel closed.
+root - INFO - 正在执行命令 python task_planner.py --art_name "PDAC-20260117-180520-336-art.nii.gz" --ven_name "PDAC-20260117-180520-336-ven.nii.gz" --seg_name "PDAC-20260117-180520-336.nii.gz"  ...
+utils.networks.connector - INFO - 正在执行远程命令: cd /data/home/scxi925/run/zty/warkspaces/server-daemon && source /root/miniconda3/etc/profile.d/conda.sh && conda activate nnunet310 && python task_planner.py --art_name "PDAC-20260117-180520-336-art.nii.gz" --ven_name "PDAC-20260117-180520-336-ven.nii.gz" --seg_name "PDAC-20260117-180520-336.nii.gz" 
+paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 0] EOF received (0)
+paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 1 opened.
+paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+paramiko.transport - DEBUG - [chan 1] EOF received (1)
+utils.networks.connector - ERROR - 命令执行失败，退出码: 1
+utils.networks.connector - ERROR - 错误信息: bash: line 1: /root/miniconda3/etc/profile.d/conda.sh: Permission denied
+
+paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 2 opened.
+paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+paramiko.transport - DEBUG - [chan 2] EOF received (2)
+paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (1/30)...
+paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 3 opened.
+paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+paramiko.transport - DEBUG - [chan 3] EOF received (3)
+paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (2/30)...
+paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 4 opened.
+paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+paramiko.transport - DEBUG - [chan 4] EOF received (4)
+paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (3/30)...
+paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 5 opened.
+paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+paramiko.transport - DEBUG - [chan 5] EOF received (5)
+paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (4/30)...
+paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 6 opened.
+paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+paramiko.transport - DEBUG - [chan 6] EOF received (6)
+paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (5/30)...
+paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 7 opened.
+paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+paramiko.transport - DEBUG - [chan 7] EOF received (7)
+paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (6/30)...
+paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 8 opened.
+paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+paramiko.transport - DEBUG - [chan 8] EOF received (8)
+paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (7/30)...
+paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 9 opened.
+paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+paramiko.transport - DEBUG - [chan 9] EOF received (9)
+paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (8/30)...
+paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 10 opened.
+paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+paramiko.transport - DEBUG - [chan 10] EOF received (10)
+paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+root - INFO - 正在等待文件 PDAC-20260117-180520-336.nii.gz 就绪 (9/30)...
+paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+paramiko.transport - DEBUG - Secsh channel 11 opened.
+paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+paramiko.transport - DEBUG - [chan 11] EOF received (11)

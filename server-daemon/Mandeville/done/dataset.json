@@ -1,0 +1,16 @@
+{
+    "channel_names": {
+        "0": "artery",
+        "1": "vein"
+    },
+    "labels": {
+        "background": 0,
+        "artery": 1,
+        "tumor": 2,
+        "vein": 3,
+        "pancreas": 4,
+        "duct": 5
+    },
+    "numTraining": 59,
+    "file_ending": ".nii.gz"
+}
